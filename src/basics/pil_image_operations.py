@@ -1,6 +1,9 @@
+from pathlib import Path
 from PIL import Image 
 
-img = Image.open('car.jpg') 
+IMAGE_PATH = str(Path(__file__).resolve().parents[2] / "assets" / "car.jpg")
+
+img = Image.open(IMAGE_PATH) 
 
 #------------------------------------Image fundamentals ----- 
 
@@ -24,7 +27,7 @@ img = Image.open('car.jpg')
 
 from PIL import Image
 
-img = Image.open("car.jpg")
+img = Image.open(IMAGE_PATH)
 img.resize((240, 240))
 
 # --------------------------Upscaling: 2x------------------------

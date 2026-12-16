@@ -1,8 +1,12 @@
+from pathlib import Path
+
+IMAGE_PATH = str(Path(__file__).resolve().parents[2] / "assets" / "car.jpg")
+
 # ------------------------------------Image Showcase-------------------------------------------------
 
 # import cv2
 
-# img = cv2.imread("car.jpg")   # reads the image 
+# img = cv2.imread(IMAGE_PATH)   # reads the image 
 
 # cv2.namedWindow("My Car", cv2.WINDOW_NORMAL) # says named window along with it says we can edit in our mouse 
 # cv2.imshow("My Car", img)   # it's display the image 
@@ -15,7 +19,7 @@
 
 # import cv2 
 
-# img = cv2.imread('car.jpg') 
+# img = cv2.imread(IMAGE_PATH) 
 
 # cv2.namedWindow("My Car", cv2.WINDOW_NORMAL)
 # cv2.resizeWindow("My Car", 800, 600)
@@ -30,7 +34,7 @@
 
 # import cv2 
 
-# img = cv2.imread('car.jpg') 
+# img = cv2.imread(IMAGE_PATH) 
 
 # #image shape and size 
 #img.shape describes the structure of the image.
@@ -81,7 +85,7 @@
 
 # import cv2 
 
-# img = cv2.imread("car.jpg") 
+# img = cv2.imread(IMAGE_PATH) 
 # x = 100 ; y = 100 
 
 # pixel = img[y, x] 
@@ -105,7 +109,7 @@
 # import cv2
 
 # # Read image
-# img = cv2.imread("car.jpg")
+# img = cv2.imread(IMAGE_PATH)
 
 # print("Original Image Shape:", img.shape)
 
@@ -179,7 +183,7 @@
 
 # import cv2 
 
-# img = cv2.imread('car.jpg')
+# img = cv2.imread(IMAGE_PATH)
 
 
 # copy_img = img[100:300, 100:300].copy() 
@@ -199,7 +203,7 @@
 # import cv2 
 
 # # Read original image (BGR)
-# img = cv2.imread("car.jpg")
+# img = cv2.imread(IMAGE_PATH)
 
 # cv2.namedWindow("Original Image", cv2.WINDOW_NORMAL)
 # cv2.resizeWindow("Original Image", 700, 700)

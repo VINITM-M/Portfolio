@@ -1,7 +1,11 @@
 
+from pathlib import Path
+
+IMAGE_PATH = str(Path(__file__).resolve().parents[2] / "assets" / "car.jpg")
+
 # -------------------------------History ---------------------------
 
-# with open("car.jpg", "rb") as f:
+# with open(IMAGE_PATH, "rb") as f:
 #     data = f.read() 
 
 # #total number of bytes in the file, which is the file size on disk.
@@ -18,7 +22,7 @@
 # -------------------------------Read with PIL  ---------------------------
 
 # from PIL import Image 
-# img = Image.open("car.jpg")
+# img = Image.open(IMAGE_PATH)
 
 # print(img.format)    # 'JPEG'
 # print(img.size)       # (width, height), e.g. (1920, 1080). Width comes first

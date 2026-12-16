@@ -1,9 +1,12 @@
 #----------------- RGB BASED Thresholding for color extraction-------------------------------------- 
 
+from pathlib import Path
 import cv2 
 import numpy as np 
 
-img = cv2.imread('car.jpg') 
+IMAGE_PATH = str(Path(__file__).resolve().parents[2] / "assets" / "car.jpg")
+
+img = cv2.imread(IMAGE_PATH) 
 
 # cv2.inRange(src, lowerb, upperb)
 #if all three channels(BGR) stastifies the condition between the lower and upper bound, then the pixel is set to 255, else it is set to 0. 
@@ -45,7 +48,7 @@ cv2.destroyAllWindows()
 
 import cv2
 
-img = cv2.imread('car.jpg') 
+img = cv2.imread(IMAGE_PATH) 
 hsv = cv2.cvtColor(img, cv2.COLOR_BGR2HSV) 
 
 cv2.imshow ("Original Image", img) 
@@ -67,7 +70,7 @@ cv2.destroyAllWindows()
 
 import cv2 
 
-img = cv2.imread("D:\Projects\OPENCV\Portfolio\car.jpg")
+img = cv2.imread(IMAGE_PATH)
 lab = cv2.cvtColor(img, cv2.COLOR_BGR2LAB)
 
 # ===Modify one channel and merge back to RGB ===
@@ -112,7 +115,7 @@ cv2.destroyAllWindows()
 # ====================================================YCrCB====================================
 
 import cv2 
-img = cv2.imread('D:\Projects\OPENCV\Portfolio\car.jpg') 
+img = cv2.imread(IMAGE_PATH) 
 
 yrcb = cv2.cvtColor(img, cv2.COLOR_BGR2YCrCb)
 y, cr, cb = cv2.split(yrcb)
